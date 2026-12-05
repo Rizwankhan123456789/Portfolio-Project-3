@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="An anonymous student research survey about study habits.">
+  <title>Study Habits | Research Survey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Study Habits survey home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span>fieldnotes<span class="brand-dot">.</span></span>
+    </a>
+    <div class="topbar-note"><span class="live-dot" aria-hidden="true"></span> A student research project</div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ONLINE RESEARCH SURVEY <span class="eyebrow-line"></span></p>
+        <h1 id="page-title">How do you<br><span>study best?</span></h1>
+        <p class="hero-text">A short survey about study routines, learning methods and focus. Your anonymous answers will help build a small research dataset.</p>
+        <div class="survey-meta">
+          <span><span class="meta-icon">◷</span> About 2 minutes</span>
+          <span><span class="meta-icon">◎</span> Anonymous</span>
+          <span><span class="meta-icon">▤</span> 6 questions</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="art-card art-card-back"></div>
+        <div class="art-card art-card-front">
+          <div class="art-card-top"><span>YOUR STUDY NOTES</span><span>✳</span></div>
+          <div class="art-scribble scribble-one"></div>
+          <div class="art-scribble scribble-two"></div>
+          <div class="art-scribble scribble-three"></div>
+          <div class="art-checks"><span>✓</span><span>✓</span><span></span></div>
+          <div class="art-book"><span></span><span></span></div>
+        </div>
+        <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div>
+        <div class="art-caption">small habits,<br>big ideas</div>
+      </div>
+    </section>
+
+    <section class="survey-shell" aria-label="Study habits survey">
+      <div class="form-heading">
+        <div><p class="section-kicker">THE QUESTIONNAIRE</p><h2>A little about your routine</h2></div>
+        <span class="required-note"><span aria-hidden="true">*</span> Required</span>
+      </div>
+      <div class="progress-track" aria-label="Survey progress"><span id="progress-fill"></span></div>
+      <p id="progress-label" class="progress-label">0 of 6 answered</p>
+
+      <form id="survey-form" novalidate>
+        <fieldset class="question" data-question="studyTime">
+          <legend><span class="question-number">01</span><span>In a typical week, how much time do you spend studying outside class? <span class="required-star">*</span></span></legend>
+          <div class="option-grid four-col">
+            <label class="choice-card"><input type="radio" name="studyTime" value="0-2 hours" required><span>0–2 hours</span></label>
+            <label class="choice-card"><input type="radio" name="studyTime" value="3-5 hours"><span>3–5 hours</span></label>
+            <label class="choice-card"><input type="radio" name="studyTime" value="6-10 hours"><span>6–10 hours</span></label>
+            <label class="choice-card"><input type="radio" name="studyTime" value="11 or more hours"><span>11+ hours</span></label>
+          </div>
+          <p class="field-error" data-error="studyTime" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="question" data-question="method">
+          <legend><span class="question-number">02</span><span>Which study method helps you learn the most? <span class="required-star">*</span></span></legend>
+          <div class="option-grid two-col">
+            <label class="choice-card"><input type="radio" name="method" value="Reading notes" required><span>Reading notes</span></label>
+            <label class="choice-card"><input type="radio" name="method" value="Practice questions"><span>Practice questions</span></label>
+            <label class="choice-card"><input type="radio" name="method" value="Videos or lessons"><span>Videos or lessons</span></label>
+            <label class="choice-card"><input type="radio" name="method" value="Group study"><span>Studying with others</span></label>
+            <label class="choice-card"><input type="radio" name="method" value="Other"><span>Another method</span></label>
+          </div>
+          <p class="field-error" data-error="method" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="question" data-question="planning">
+          <legend><span class="question-number">03</span><span>How do you usually plan your study time? <span class="required-star">*</span></span></legend>
+          <div class="option-grid two-col">
+            <label class="choice-card"><input type="radio" name="planning" value="Daily list" required><span>I make a daily to-do list</span></label>
+            <label class="choice-card"><input type="radio" name="planning" value="Weekly plan"><span>I plan the week ahead</span></label>
+            <label class="choice-card"><input type="radio" name="planning" value="Calendar or app"><span>I use a calendar or app</span></label>
+            <label class="choice-card"><input type="radio" name="planning" value="I do not usually plan"><span>I usually study without a plan</span></label>
+          </div>
+          <p class="field-error" data-error="planning" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="question" data-question="breaks">
+          <legend><span class="question-number">04</span><span>When do you usually take a break? <span class="required-star">*</span></span></legend>
+          <div class="option-grid two-col">
+            <label class="choice-card"><input type="radio" name="breaks" value="About every 25 minutes" required><span>About every 25 minutes</span></label>
+            <label class="choice-card"><input type="radio" name="breaks" value="About every 50 minutes"><span>About every 50 minutes</span></label>
+            <label class="choice-card"><input type="radio" name="breaks" value="Only when I feel tired"><span>When I start to feel tired</span></label>
+            <label class="choice-card"><input type="radio" name="breaks" value="I rarely take breaks"><span>I rarely take a break</span></label>
+          </div>
+          <p class="field-error" data-error="breaks" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="question" data-question="environment">
+          <legend><span class="question-number">05</span><span>Where do you focus best? <span class="required-star">*</span></span></legend>
+          <div class="option-grid two-col">
+            <label class="choice-card"><input type="radio" name="environment" value="A quiet room" required><span>A quiet room</span></label>
+            <label class="choice-card"><input type="radio" name="environment" value="A library or shared study space"><span>A library or shared study space</span></label>
+            <label class="choice-card"><input type="radio" name="environment" value="At home with some background noise"><span>At home, with some background noise</span></label>
+            <label class="choice-card"><input type="radio" name="environment" value="It varies"><span>It depends on the day</span></label>
+          </div>
+          <p class="field-error" data-error="environment" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="question focus-question" data-question="focus">
+          <legend><span class="question-number">06</span><span>How focused do you usually feel while studying? <span class="required-star">*</span></span></legend>
+          <p class="question-hint">Choose a number from 1 (not very focused) to 5 (very focused).</p>
+          <div class="scale-options" role="radiogroup" aria-label="Focus rating from 1 to 5">
+            <label class="scale-choice"><input type="radio" name="focus" value="1" required><span>1</span></label>
+            <label class="scale-choice"><input type="radio" name="focus" value="2"><span>2</span></label>
+            <label class="scale-choice"><input type="radio" name="focus" value="3"><span>3</span></label>
+            <label class="scale-choice"><input type="radio" name="focus" value="4"><span>4</span></label>
+            <label class="scale-choice"><input type="radio" name="focus" value="5"><span>5</span></label>
+          </div>
+          <div class="scale-caption"><span>Not very focused</span><span>Very focused</span></div>
+          <p class="field-error" data-error="focus" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="privacy-box">
+          <span class="privacy-icon" aria-hidden="true">◇</span>
+          <div class="privacy-copy"><strong>Your answers are anonymous.</strong><span>This survey does not ask for your name or email. Answers are saved to the project dataset. Please do not type personal details into any answer.</span></div>
+        </div>
+        <label class="consent-row"><input type="checkbox" id="consent" name="consent" required><span>I understand this is an anonymous student research survey and agree to submit my answers. <span class="required-star">*</span></span></label>
+        <p class="field-error consent-error" data-error="consent" aria-live="polite"></p>
+
+        <div class="form-footer">
+          <span class="form-footer-note">Your answers help create a small study habits dataset.</span>
+          <button class="submit-button" type="submit"><span>Submit my answers</span><span aria-hidden="true">↗</span></button>
+        </div>
+        <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+      </form>
+    </section>
+
+    <section class="admin-shell" id="admin-panel" aria-labelledby="admin-title">
+      <div class="admin-heading"><div><p class="section-kicker">RESEARCHER ACCESS</p><h2 id="admin-title">Survey dataset</h2><p class="admin-description">Project owner: enter the administrator key shown in the server terminal to view or download responses.</p></div><span class="lock-mark" aria-hidden="true">⌑</span></div>
+      <form id="admin-form" class="admin-login">
+        <label class="sr-only" for="admin-key">Administrator key</label>
+        <input id="admin-key" name="adminKey" type="password" autocomplete="current-password" placeholder="Enter administrator key" required>
+        <button type="submit" class="admin-button">Open dataset <span aria-hidden="true">→</span></button>
+      </form>
+      <p id="admin-status" class="admin-status" role="status" aria-live="polite"></p>
+      <div id="dataset-view" hidden>
+        <div class="dataset-toolbar"><p id="response-count" class="response-count"></p><button id="download-csv" type="button" class="download-button">Download CSV <span aria-hidden="true">↓</span></button></div>
+        <div id="summary-cards" class="summary-grid"></div>
+        <div class="table-wrap"><table><thead><tr><th>Date submitted</th><th>Weekly study</th><th>Helpful method</th><th>Planning</th><th>Breaks</th><th>Study place</th><th>Focus</th></tr></thead><tbody id="response-rows"></tbody></table></div>
+        <p class="dataset-note">Responses are stored in <code>data/responses.json</code>. Keep the administrator key private.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>FIELDNOTES <span class="brand-dot">•</span> STUDENT RESEARCH PROJECT</span><span>Built to ask better questions.</span></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>

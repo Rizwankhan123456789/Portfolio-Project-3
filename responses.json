@@ -1,0 +1,29 @@
+[
+  {
+    "submittedAt": "2026-12-04T13:49:12.506Z",
+    "studyTime": "0-2 hours",
+    "method": "Reading notes",
+    "planning": "Daily list",
+    "breaks": "About every 25 minutes",
+    "environment": "A quiet room",
+    "focus": 2
+  },
+  {
+    "submittedAt": "2026-12-04T13:52:12.546Z",
+    "studyTime": "3-5 hours",
+    "method": "Practice questions",
+    "planning": "Calendar or app",
+    "breaks": "Only when I feel tired",
+    "environment": "At home with some background noise",
+    "focus": 3
+  },
+  {
+    "submittedAt": "2026-12-04T14:39:51.325Z",
+    "studyTime": "3-5 hours",
+    "method": "Reading notes",
+    "planning": "Daily list",
+    "breaks": "About every 50 minutes",
+    "environment": "A quiet room",
+    "focus": 5
+  }
+]
